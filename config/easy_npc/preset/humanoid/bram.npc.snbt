@@ -1,0 +1,73 @@
+{
+  PresetMetadata:{
+    author:"DarkFantasyRPG",
+    category:"Valdgraf",
+    created:1796236400000L,
+    description:"Трактирщик Старый Брам: слухи, доска Кровавых контрактов и еда.",
+    entityTypeId:"easy_npc:humanoid",
+    modified:1796236400000L,
+    name:"Old Bram (Valdgraf Innkeeper)",
+    variantType:"FARMER_01",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]
+      }
+    },
+    CustomName:'{"color":"#D8B878","bold":true,"text":"Старый Брам"}',
+    DialogData:{
+      DialogDataSet:[{
+        Buttons:[{
+          Actions:[{
+            Cmd:"/contract spawn 1 @initiator",ExecAsUser:0b,PermLevel:2,Type:"COMMAND"
+          },{
+            Type:"CLOSE_DIALOG"
+          }],Label:"contract_t1",Name:"Взять Кровавый контракт (Тир I)"
+        },{
+          Actions:[{
+            Cmd:"/contract spawn 2 @initiator",ExecAsUser:0b,PermLevel:2,Type:"COMMAND"
+          },{
+            Type:"CLOSE_DIALOG"
+          }],Label:"contract_t2",Name:"Взять Кровавый контракт (Тир II)"
+        },{
+          Actions:[{
+            ExecAsUser:1b,PermLevel:0,Type:"OPEN_TRADING_SCREEN"
+          }],Label:"open_trade",Name:"Провизия и скупка трофеев"
+        },{
+          Actions:[{Type:"CLOSE_DIALOG"}],Label:"leave",Name:"Отойти от стойки"
+        }],Label:"default",Name:"Таверна «Потухший Фонарь»",Priority:10,Texts:[{
+          Text:"Заходи, грейся, только грязь с сапог стряхни. На доске у стойки висят заказы — за стенами снова рыщут именные твари.\\n\\nКонтракт лучше принимать уже на вылазке, но если принесёшь трофей — оплачу звонкой монетой."
+        }]
+      }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    HandItems:[{
+      Count:1b,id:"minecraft:bread"
+    },{
+      Count:1b,id:"minecraft:lantern"
+    }],
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]
+    },
+    Offers:{
+      Inventory:{},
+      Recipes:{
+        Recipes:[
+          {buy:{Count:5b,id:"darkfantasyrpg:obol_coin"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:2b,id:"minecraft:bread"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:1b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:2b,id:"minecraft:cooked_beef"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:1b,id:"darkfantasyrpg:contract_trophy"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:15b,id:"darkfantasyrpg:obol_pouch"},specialPrice:0,uses:0,xp:0}
+        ]
+      }
+    },
+    PersistenceRequired:1b,
+    PresetUUID:[I;-1012011003,1012011003,-1112011003,1212011003],
+    SkinData:{Name:"FARMER_01"},
+    TradingData:{TradingDataSet:{LastReset:0L,Type:"BASIC"}},
+    VariantType:"FARMER_01",
+    id:"easy_npc:humanoid"
+  }
+}

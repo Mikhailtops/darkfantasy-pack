@@ -1,0 +1,97 @@
+
+[economy]
+
+	[economy.loot]
+		#If true, obols only drop when killed by a player (prevents grinder/fall-trap farming).
+		onlyPlayerKills = true
+		#If true, fake players (automated deployers/killers) do not trigger obol drops.
+		ignoreFakePlayers = true
+		#If true, drops of 10+ obols are split into obol_pouch (10) + obol_coin (1) to reduce item entities.
+		compressLargeDropsToPouches = true
+		#Whitelist of elite mobs and mini-bosses that drop physical obols.
+		#Vanilla and unlisted mobs never drop obols.
+		#Format: "modid:entity_id|min|max|chance" (chance in 0.0..1.0).
+		eliteMobObolDrops = ["born_in_chaos_v1:skeleton_thrasher|1|3|0.65", "born_in_chaos_v1:nightmare_stalker|2|5|0.75", "born_in_chaos_v1:fallen_chaos_knight|2|4|0.70", "born_in_chaos_v1:lord_pumpkinhead|8|15|1.0", "sons_of_sins:wistiver|1|3|0.60", "sons_of_sins:walking_bed|2|4|0.65", "sons_of_sins:butcher|3|6|0.80", "graveyard:reaper|2|4|0.70", "graveyard:nameless_hanged|2|5|0.75", "graveyard:lich|10|20|1.0"]
+
+[bonfires]
+	#Base obol cost to purify all active curses at a Sanctuary Bonfire.
+	#Range: 0 ~ 1000000
+	purifyCurseCost = 120
+	#How long a Travel Campfire burns before disappearing (in seconds). Default: 150s (2.5 min).
+	#Range: 10 ~ 3600
+	travelCampfireDurationSeconds = 150
+	#Cooldown in seconds after placing a Travel Campfire in expedition/event zones. Default: 600s (10 min).
+	#Range: 0 ~ 86400
+	travelCampfireExpeditionCooldownSeconds = 600
+	#If false, Travel Campfires cannot be placed inside 'event' (arena) zones.
+	allowTravelCampfireInEventZones = false
+
+[zones]
+	#Minimum seconds between automatic/waygate resets of a zone.
+	#Range: 10 ~ 86400
+	zoneResetCooldownSeconds = 300
+	#Minutes of having 0 players inside an expedition/event zone before auto-resetting it.
+	#Range: 1 ~ 1440
+	zoneAutoResetEmptyMinutes = 25
+
+[roulette]
+	#Enable or disable Death Roulette on player death.
+	enabled = true
+	#Weight for charon_tax (lose 20-30% obols).
+	#Range: 0 ~ 1000
+	weightCharonTax = 25
+	#Weight for soul_shard (-4 max HP curse).
+	#Range: 0 ~ 1000
+	weightSoulShard = 20
+	#Weight for gear_rot (-25% durability on armor/hotbar weapons).
+	#Range: 0 ~ 1000
+	weightGearRot = 20
+	#Weight for weakness_mark (12m +25% dmg taken & no regen outside bonfires).
+	#Range: 0 ~ 1000
+	weightWeaknessMark = 15
+	#Weight for abyss_tribute (remove 1 random non-gear/non-protected stack).
+	#Range: 0 ~ 1000
+	weightAbyssTribute = 10
+	#Weight for double_debt (next death spins twice).
+	#Range: 0 ~ 1000
+	weightDoubleDebt = 5
+	#Weight for mercy (no penalty).
+	#Range: 0 ~ 1000
+	weightMercy = 5
+
+[flask]
+	#Base fraction of max HP restored by Ashen Flask at level 1 (0.40 = 40%).
+	#Range: 0.05 ~ 1.0
+	baseHealPercent = 0.4
+	#Additional max HP fraction restored per flask level above 1.
+	#Range: 0.0 ~ 0.5
+	healPercentPerLevel = 0.05
+	#Maximum Ashen Flask upgrade level.
+	#Range: 1 ~ 10
+	maxLevel = 5
+	#Base obol cost to upgrade Ashen Flask from level 1 to 2.
+	#Range: 0 ~ 100000
+	upgradeBaseCost = 180
+	#Additional obol cost per existing flask level.
+	#Range: 0 ~ 100000
+	upgradeStepCost = 120
+
+[starter]
+	#If true, automatically gives new players starter gear, Ashen Flask, 30 obols, and the memo book on first world join.
+	enableAutoStarterKit = true
+	#If true, plays the cinematic intro overlay (~1s delay) on a player's first join.
+	enableAutoIntroOnFirstJoin = true
+
+[world_events]
+	#If true, rare atmospheric world events can trigger in the Overworld outside cities.
+	enabled = true
+	#Duration of random world events in seconds (default 300s = 5 min).
+	#Range: 60 ~ 1800
+	durationSeconds = 300
+	#Minimum cooldown in seconds between automatic world events (default 1500s = 25 min).
+	#Range: 120 ~ 14400
+	minIntervalSeconds = 1500
+	#Chance per check once cooldown expires that a random world event begins.
+	#Range: 0.01 ~ 1.0
+	triggerChance = 0.35
+

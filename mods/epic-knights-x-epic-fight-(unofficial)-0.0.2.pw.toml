@@ -1,0 +1,8 @@
+name = "epic-knights-x-epic-fight-(unofficial)-0.0.2"
+filename = "epic-knights-x-epic-fight-(unofficial)-0.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tZGofx5T/versions/AeXm6yRc/epic-knights-x-epic-fight-%28unofficial%29-0.0.2.jar"
+hash-format = "sha512"
+hash = "f8f4e342d439ea94b4e414a5c8cccc9dbc94984c2dc9844a57bc2514dc7ddf811c7e730e56867fdb6cf8ae2845645dc9ba80cf743c8b0eba12fd3f5814eece29"

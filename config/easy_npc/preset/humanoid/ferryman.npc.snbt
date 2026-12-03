@@ -1,0 +1,50 @@
+{
+  PresetMetadata:{
+    author:"DarkFantasyRPG",
+    category:"Valdgraf",
+    created:1796236400000L,
+    description:"Перевозчик у врат Вальдгрейва: открывает экран путешествий (/travel open).",
+    entityTypeId:"easy_npc:humanoid",
+    modified:1796236400000L,
+    name:"Ferryman (Valdgraf)",
+    variantType:"KNIGHT_02",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]
+      }
+    },
+    CustomName:'{"color":"#A8B8C8","bold":true,"text":"Перевозчик"}',
+    DialogData:{
+      DialogDataSet:[{
+        Buttons:[{
+          Actions:[{
+            Cmd:"/travel open @initiator",ExecAsUser:0b,PermLevel:2,Type:"COMMAND"
+          }],Label:"open_travel",Name:"Отправиться в путь"
+        },{
+          Actions:[{Type:"CLOSE_DIALOG"}],Label:"leave",Name:"Я остаюсь в городе"
+        }],Label:"default",Name:"Тропы сквозь мрак",Priority:10,Texts:[{
+          Text:"Лошади наготове, а фонарь ещё держит пламя.\\n\\nНазови место из тех, что тебе открыты — и я проведу тебя сквозь мрак за умеренную плату оболами."
+        }]
+      }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    HandItems:[{
+      Count:1b,id:"minecraft:soul_lantern"
+    },{
+      Count:1b,id:"minecraft:air"
+    }],
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]
+    },
+    PersistenceRequired:1b,
+    PresetUUID:[I;-1012011006,1012011006,-1112011006,1212011006],
+    SkinData:{Name:"KNIGHT_02"},
+    VariantType:"KNIGHT_02",
+    id:"easy_npc:humanoid"
+  }
+}

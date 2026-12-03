@@ -1,0 +1,8 @@
+name = "nohurtflash-1.20.1-0.1.2"
+filename = "nohurtflash-1.20.1-0.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WJFQxAWv/versions/FYSwT7iB/nohurtflash-1.20.1-0.1.2.jar"
+hash-format = "sha512"
+hash = "75540f2c9c4e08f158593bbcf576fd6e4a8906feeacb9e21ced4a4ec0d6939a7723c45ec4e601faf17789c7415cbeee9c786779620d9bb69e31793e4816a1185"

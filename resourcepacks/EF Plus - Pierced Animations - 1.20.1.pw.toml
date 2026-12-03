@@ -1,0 +1,8 @@
+name = "EF Plus - Pierced Animations - 1.20.1"
+filename = "EF Plus - Pierced Animations - 1.20.1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TKm5YF4T/versions/qGXkuaA5/EF%20Plus%20-%20Pierced%20Animations%20-%201.20.1.zip"
+hash-format = "sha512"
+hash = "a39c0fbb85d553ed381f986ac6647d32ca980842a7a4d185dd9bc2d301c334ebc32eb25a2a5e0d8ce81378e29b32cf12fead169b7fb6bf9fc96f9ee1f4129915"

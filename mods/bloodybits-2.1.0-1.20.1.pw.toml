@@ -1,0 +1,8 @@
+name = "bloodybits-2.1.0-1.20.1"
+filename = "bloodybits-2.1.0-1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4xxMfxFO/versions/7LwRzFUd/bloodybits-2.1.0-1.20.1.jar"
+hash-format = "sha512"
+hash = "95a269399060be37def6501ab81e940a2f564f5c238b8e55d4949778b0965aaa9ea1026b0c5488d6b773116e62594801d479270d3dc3a4d7e1f8ee78ab964a37"

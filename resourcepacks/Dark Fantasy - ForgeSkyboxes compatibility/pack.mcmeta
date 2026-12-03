@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Dark Fantasy: ForgeSkyboxes compatibility for Dramatic Skys"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "celestial",
+        "path": "sky/.*"
+      }
+    ]
+  }
+}

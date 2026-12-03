@@ -1,0 +1,8 @@
+name = "texturereload-1.0.0"
+filename = "texturereload-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wnkNVvSH/versions/4nR4eFdM/texturereload-1.0.0.jar"
+hash-format = "sha512"
+hash = "6847aeb95dfbcff858b9fe0ec319b745eea118cf1a2b55bf3b88edfca5c83311f78eba84e09e8fda12625ba380bf7ff58e2a5c1b7ca0deb5de997f13cce74ec1"

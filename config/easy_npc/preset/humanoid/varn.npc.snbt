@@ -1,0 +1,74 @@
+{
+  PresetMetadata:{
+    author:"DarkFantasyRPG",
+    category:"Valdgraf",
+    created:1796236400000L,
+    description:"Кузнец Варн Железнорук: продажа стартового оружия и брони Epic Knights за оболы.",
+    entityTypeId:"easy_npc:humanoid",
+    modified:1796236400000L,
+    name:"Varn Ironhand (Valdgraf Blacksmith)",
+    variantType:"FARMER_01",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]
+      }
+    },
+    ArmorItems:[{
+      Count:1b,id:"magistuarmory:brigandine_boots",tag:{Damage:0}
+    },{
+      Count:1b,id:"minecraft:air"
+    },{
+      Count:1b,id:"magistuarmory:brigandine_chestplate",tag:{Damage:0}
+    },{
+      Count:1b,id:"minecraft:air"
+    }],
+    CustomName:'{"color":"#E0A860","bold":true,"text":"Варн Железнорук"}',
+    DialogData:{
+      DialogDataSet:[{
+        Buttons:[{
+          Actions:[{
+            ExecAsUser:1b,PermLevel:0,Type:"OPEN_TRADING_SCREEN"
+          }],Label:"open_trade",Name:"Посмотреть ковку и доспехи"
+        },{
+          Actions:[{Type:"CLOSE_DIALOG"}],Label:"leave",Name:"Уйти"
+        }],Label:"default",Name:"Кузница Вальдгрейва",Priority:10,Texts:[{
+          Text:"Горн еле дышит, а железо нынче в цене, Связанный.\\n\\nЕсли собрался за стены — не суйся туда с ржавым обломком. Выбирай клинок, щит или кольчугу, пока есть чем платить."
+        }]
+      }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    HandItems:[{
+      Count:1b,id:"magistuarmory:blacksmith_hammer",tag:{Damage:0}
+    },{
+      Count:1b,id:"minecraft:iron_ingot"
+    }],
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]
+    },
+    Offers:{
+      Inventory:{},
+      Recipes:{
+        Recipes:[
+          {buy:{Count:2b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"magistuarmory:iron_shortsword",tag:{Damage:0}},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:4b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"magistuarmory:iron_bastardsword",tag:{Damage:0}},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:2b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"magistuarmory:iron_heatershield",tag:{Damage:0}},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:3b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"magistuarmory:chainmail_helmet",tag:{Damage:0}},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:5b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"magistuarmory:brigandine_chestplate",tag:{Damage:0}},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:4b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"magistuarmory:chainmail_leggings",tag:{Damage:0}},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:3b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"magistuarmory:brigandine_boots",tag:{Damage:0}},specialPrice:0,uses:0,xp:0}
+        ]
+      }
+    },
+    PersistenceRequired:1b,
+    PresetUUID:[I;-1012011002,1012011002,-1112011002,1212011002],
+    SkinData:{Name:"FARMER_01"},
+    TradingData:{TradingDataSet:{LastReset:0L,Type:"BASIC"}},
+    VariantType:"FARMER_01",
+    id:"easy_npc:humanoid"
+  }
+}

@@ -1,0 +1,12 @@
+name = "Dark Fantasy RPG"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d0288918fb95ed87a4bbdbe6f4fa92837235f25beb9b7f035d1171fdf7f030bd"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"

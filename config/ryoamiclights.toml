@@ -1,0 +1,165 @@
+
+[light_sources]
+	water_sensitive_check = true
+	block_entities = true
+	entities = true
+	self = true
+
+	[light_sources.settings]
+
+		[light_sources.settings.entities]
+
+			[light_sources.settings.entities.minecraft]
+				chicken = true
+				axolotl = true
+				bee = true
+				arrow = true
+				cow = true
+				fox = true
+				tropical_fish = true
+				chest_minecart = true
+				pig = true
+				slime = true
+				skeleton = true
+				iron_golem = true
+				bat = true
+				rabbit = true
+				cat = true
+				zombie = true
+				armor_stand = true
+				drowned = true
+				sheep = true
+				experience_orb = true
+				player = true
+				dolphin = true
+				item = true
+				stray = true
+				wolf = true
+				villager = true
+				skeleton_horse = true
+				salmon = true
+				zombie_villager = true
+				item_frame = true
+				polar_bear = true
+				hopper_minecart = true
+				horse = true
+				evoker = true
+				cave_spider = true
+				witch = true
+				glow_squid = true
+				cod = true
+				squid = true
+				spider = true
+				creeper = true
+				lightning_bolt = true
+				enderman = true
+
+			[light_sources.settings.entities.sons_of_sins]
+				betrayed_guzzler = true
+				null_pr = true
+				prowler = true
+				butcher = true
+				devourer = true
+
+			[light_sources.settings.entities.irons_spellbooks]
+				blood_slash = true
+				arcane_shackle = true
+				small_magic_arrow = true
+				necromancer = true
+				acid_orb = true
+				black_hole = true
+				ender_chain = true
+				poison_cloud = true
+
+			[light_sources.settings.entities.graveyard]
+				acolyte = true
+				revenant = true
+				raven = true
+				corrupted_vindicator = true
+				skeleton_creeper = true
+				corrupted_pillager = true
+				ghoul = true
+				crow = true
+				nightmare = true
+				magpie = true
+
+			[light_sources.settings.entities.born_in_chaos_v1]
+				pumpkin_spirit = true
+				zombie_fisherman = true
+				pumpkin_bomb = true
+				decaying_zombie = true
+				fallen_chaos_knight = true
+				senor_pumpkin = true
+				staffof_blindness_projectile = true
+				dark_vortex = true
+				lord_pumpkinhead = true
+				glutton_fish = true
+				skeleton_thrasher = true
+				corpse_fish = true
+				siamese_skeletons = true
+				zombie_bruiser = true
+				lords_felsteed = true
+				lord_pumpkinhead_withouta_horse = true
+				siamese_skeletonsleft = true
+				krampus = true
+				bloody_gadfly = true
+				zombie_clown = true
+				door_knight = true
+				siamese_skeletonsright = true
+				thornshell_crab = true
+				diamond_termite = true
+				maggot = true
+				spiritof_chaos = true
+				seared_spirit = true
+				decrepit_skeleton = true
+				skeleton_demoman = true
+				baby_spider = true
+				dread_hound = true
+				baby_skeleton = true
+				swarmer = true
+				zombie_lumberjack = true
+				barrel_zombie = true
+				restless_spirit = true
+				bonescaller = true
+				phantom_creeper = true
+				pumpkin_dunce = true
+				dire_hound_leader = true
+				supreme_bonescaller = true
+				mother_spider = true
+				baby_skeleton_minion = true
+				staffof_magic_arrows_2_projectile = true
+				corpse_fly = true
+				pumpkin_bruiser = true
+
+			[light_sources.settings.entities.easy_npc]
+				pillager = true
+				humanoid = true
+				epic_fight_zombie_raw = true
+
+			[light_sources.settings.entities.mowziesmobs]
+				umvuthana_crane = true
+				umvuthi = true
+				grottol = true
+				ferrous_wroughtnaut = true
+
+			[light_sources.settings.entities.wom]
+				targeting_helper = true
+				antitheus_darkness = true
+
+			[light_sources.settings.entities.cataclysm]
+				royal_draugr = true
+				aptrgangr = true
+				draugr = true
+				the_harbinger = true
+				the_watcher = true
+				the_prowler = true
+				modern_remnant = true
+
+			[light_sources.settings.entities.goety]
+				ice_bouquet = true
+				vanguard_servant = true
+				wraith_servant = true
+
+			[light_sources.settings.entities.apexcore]
+				seat = true
+

@@ -1,0 +1,8 @@
+name = "womplus-20.14.1.3.2"
+filename = "womplus-20.14.1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wvXVTWeB/versions/A1gPbg9D/womplus-20.14.1.3.2.jar"
+hash-format = "sha512"
+hash = "ab236468284fed0d0d34e6811d0e79aa9c85f86517c577ea6c63c56fca835325f8e8fcb04443df2e5ea451522423c8eef047aa0a8fc3416e0789bcce8f191aec"

@@ -1,0 +1,8 @@
+name = "goety-2.5.61.1"
+filename = "goety-2.5.61.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4ZVIxU8x/versions/a2sxG7G0/goety-2.5.61.1.jar"
+hash-format = "sha512"
+hash = "d52d0f6b3be14923a8b9494c5fc47f346b041e31f64885843c125737cc1eb515639f7fedf1f57cfd33d6c669d9257702d2bee8fb7e5d10aa2bb0c967ec73a009"

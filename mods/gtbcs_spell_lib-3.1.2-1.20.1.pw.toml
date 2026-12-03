@@ -1,0 +1,8 @@
+name = "gtbcs_spell_lib-3.1.2-1.20.1"
+filename = "gtbcs_spell_lib-3.1.2-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wXoQ9BqX/versions/MUi5KbuV/gtbcs_spell_lib-3.1.2-1.20.1.jar"
+hash-format = "sha512"
+hash = "8169f49651e441d5fc31bb59b26de213ae740bc5cc29d8aaf7c85341668bcc43f418ff6669c2c4689e0f3d01f07ef956318fadc16bd8d71d0ed7c258bb9b416a"

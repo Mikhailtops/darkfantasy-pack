@@ -1,0 +1,66 @@
+{
+  PresetMetadata:{
+    author:"DarkFantasyRPG",
+    category:"Valdgraf",
+    created:1796236400000L,
+    description:"Скупщик Орин: продажа походных костров, Пепельных знаков и фонарей + скупка трофеев.",
+    entityTypeId:"easy_npc:humanoid",
+    modified:1796236400000L,
+    name:"Fence Orin (Valdgraf)",
+    variantType:"SECURITY_01",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]
+      }
+    },
+    CustomName:'{"color":"#C8A464","bold":true,"text":"Скупщик Орин"}',
+    DialogData:{
+      DialogDataSet:[{
+        Buttons:[{
+          Actions:[{
+            ExecAsUser:1b,PermLevel:0,Type:"OPEN_TRADING_SCREEN"
+          }],Label:"open_trade",Name:"Показать товары и трофеи"
+        },{
+          Actions:[{Type:"CLOSE_DIALOG"}],Label:"leave",Name:"Уйти"
+        }],Label:"default",Name:"Лавка Орина",Priority:10,Texts:[{
+          Text:"Не смотри так хмуро — здесь единственное место, где тебе продадут сухой костёр, фонарь, Пепельный знак, Потёртый Атлас и редкую Печать Странника.\\n\\nА если принёс с охоты трофей Кровавого контракта — кладём на прилавок, я дам хорошую цену."
+        }]
+      }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    HandItems:[{
+      Count:1b,id:"darkfantasyrpg:obol_pouch"
+    },{
+      Count:1b,id:"minecraft:lantern"
+    }],
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]
+    },
+    Offers:{
+      Inventory:{},
+      Recipes:{
+        Recipes:[
+          {buy:{Count:15b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"darkfantasyrpg:weathered_atlas"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:8b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"darkfantasyrpg:wayfarer_seal"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:7b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"darkfantasyrpg:travel_campfire"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:5b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"darkfantasyrpg:ashen_sign"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:2b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"minecraft:lantern"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:1b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:8b,id:"minecraft:torch"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:1b,id:"darkfantasyrpg:contract_trophy"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:18b,id:"darkfantasyrpg:obol_pouch"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:1b,id:"darkfantasyrpg:charon_seal"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:4b,id:"darkfantasyrpg:obol_pouch"},specialPrice:0,uses:0,xp:0}
+        ]
+      }
+    },
+    PersistenceRequired:1b,
+    PresetUUID:[I;-1012011004,1012011004,-1112011004,1212011004],
+    SkinData:{Name:"SECURITY_01"},
+    TradingData:{TradingDataSet:{LastReset:0L,Type:"BASIC"}},
+    VariantType:"SECURITY_01",
+    id:"easy_npc:humanoid"
+  }
+}

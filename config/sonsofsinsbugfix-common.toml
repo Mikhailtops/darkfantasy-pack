@@ -1,0 +1,35 @@
+
+[general]
+	#修复 SonsOfSinsMod 延迟任务队列的 tick<=0 永久内存泄漏、异常中断、跨档残留与血池灌爆问题
+	fixWorkQueueLeaks = true
+	#为原模组缺失 MapColor 的 22 个方块补齐地图色，修复 Xaero 地图与原版地图穿透隐形
+	fixMapColors = true
+	#优化高频方块与实体 tick 开销（骨灰坛事件驱动更新、血池空转节流、变形工具按需写 NBT、药水判空与生物扫描优化）
+	reduceTickOverhead = true
+
+[entities]
+	#修正全部 25 个实体错按方块数填写的超大区块追踪半径（原 64~256 区块）
+	fixEntityTrackingRange = true
+	#原罪 Boss 与幽灵实体的区块追踪半径（单位：区块）
+	#Range: 4 ~ 32
+	sinBossTrackingRange = 10
+	#常规血肉生物与器官实体的区块追踪半径（单位：区块）
+	#Range: 3 ~ 24
+	normalMobTrackingRange = 8
+	#弹射物实体的区块追踪半径（单位：区块）
+	#Range: 2 ~ 16
+	projectileTrackingRange = 4
+	#阻止背叛吞噬者在蘑菇岛与深暗之域等安全群系自然刷新
+	excludeSafeBiomesFromBetrayedGuzzler = true
+	#阻止原罪怪破坏不可破坏方块（基岩/命令方块/传送门框架等）与无掉落吃箱子，并遵循 mobGriefing 及缓存射线检测
+	fixSinMonsterBlockBreaking = true
+	#是否允许背叛吞噬者受击时抢夺玩家主手武器（开启时亦已修复丢物、残血瞬偷与耐久随机损毁问题）
+	allowBetrayedGuzzlerStealWeapon = true
+	#细胞分裂（Cell Division）死亡分裂时的 16 格内同类实体密度上限
+	#Range: 1 ~ 64
+	cellDivisionNearbyCap = 8
+	#是否允许原罪怪在远离玩家时自然消失（默认 false 保持原版 Boss 不刷掉设计）
+	allowSinMonsterDespawn = false
+	#防止已驯服血肉造物（如狩猎模式的 Guzzler）攻击主人、同队队友或在关闭 PvP 的服务器上攻击其他玩家
+	protectTeammatesFromPetHunting = true
+

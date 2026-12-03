@@ -1,0 +1,47 @@
+{
+  PresetMetadata:{
+    author:"DarkFantasyRPG",
+    category:"Valdgraf",
+    created:1796236400000L,
+    description:"Стражник-заглушка у перекрытых улиц: при клике выводит предупреждение субтитрами.",
+    entityTypeId:"easy_npc:humanoid",
+    modified:1796236400000L,
+    name:"Valdgraf Gate Guard",
+    variantType:"KNIGHT_01",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+          Cmd:"/gm whisper @initiator Дальше проход закрыт по приказу Капитана. Город ещё не очищен от скверны.",ExecAsUser:0b,PermLevel:2,Type:"COMMAND"
+        }]
+      }
+    },
+    ArmorItems:[{
+      Count:1b,id:"magistuarmory:chainmail_boots",tag:{Damage:0}
+    },{
+      Count:1b,id:"magistuarmory:chainmail_leggings",tag:{Damage:0}
+    },{
+      Count:1b,id:"magistuarmory:chainmail_chestplate",tag:{Damage:0}
+    },{
+      Count:1b,id:"magistuarmory:barbute",tag:{Damage:0}
+    }],
+    CustomName:'{"color":"#9AA2AC","text":"Страж Вальдгрейва"}',
+    EasyNPCVersion:3,
+    HandItems:[{
+      Count:1b,id:"magistuarmory:iron_concavehalberd",tag:{Damage:0}
+    },{
+      Count:1b,id:"magistuarmory:iron_heatershield",tag:{Damage:0}
+    }],
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]
+    },
+    PersistenceRequired:1b,
+    PresetUUID:[I;-1012011007,1012011007,-1112011007,1212011007],
+    SkinData:{Name:"KNIGHT_01"},
+    VariantType:"KNIGHT_01",
+    id:"easy_npc:humanoid"
+  }
+}

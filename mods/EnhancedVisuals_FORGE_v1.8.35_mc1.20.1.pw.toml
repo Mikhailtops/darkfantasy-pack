@@ -1,0 +1,8 @@
+name = "EnhancedVisuals_FORGE_v1.8.35_mc1.20.1"
+filename = "EnhancedVisuals_FORGE_v1.8.35_mc1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/KjL0jE2w/versions/VTt8f9Ot/EnhancedVisuals_FORGE_v1.8.35_mc1.20.1.jar"
+hash-format = "sha512"
+hash = "0be5fdffa8794ea67d35f6a4bea1c1f6e5663f033502f860bc121fd7f455ed9232a85d06d1e12fd101e57a84802bac1377176709910643130bff5bab62359f0b"

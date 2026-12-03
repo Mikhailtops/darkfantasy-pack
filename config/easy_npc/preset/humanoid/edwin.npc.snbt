@@ -1,0 +1,64 @@
+{
+  PresetMetadata:{
+    author:"DarkFantasyRPG",
+    category:"Valdgraf",
+    created:1796236400000L,
+    description:"Магистр Эдвин: алхимик и продажа фляг/настоек.",
+    entityTypeId:"easy_npc:humanoid",
+    modified:1796236400000L,
+    name:"Magister Edwin (Valdgraf Alchemist)",
+    variantType:"PROFESSOR_01",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]
+      }
+    },
+    CustomName:'{"color":"#9CC2D8","bold":true,"text":"Магистр Эдвин"}',
+    DialogData:{
+      DialogDataSet:[{
+        Buttons:[{
+          Actions:[{
+            ExecAsUser:1b,PermLevel:0,Type:"OPEN_TRADING_SCREEN"
+          }],Label:"open_trade",Name:"Приобрести фляги и настои"
+        },{
+          Actions:[{Type:"CLOSE_DIALOG"}],Label:"leave",Name:"Уйти"
+        }],Label:"default",Name:"Алхимическая лавка",Priority:10,Texts:[{
+          Text:"Кровь утекает быстрее, чем надежда, путник.\\n\\nВозьми лечебных фляг на пояс — и не забудь Настойку Ясности, если сунешься в тёмные руины без факелов."
+        }]
+      }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    HandItems:[{
+      Count:1b,id:"darkfantasyrpg:clarity_tincture"
+    },{
+      Count:1b,id:"minecraft:book"
+    }],
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]
+    },
+    Offers:{
+      Inventory:{},
+      Recipes:{
+        Recipes:[
+          {buy:{Count:3b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"darkfantasyrpg:small_healing_flask"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:6b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"darkfantasyrpg:medium_healing_flask"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:11b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"darkfantasyrpg:large_healing_flask"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:4b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"darkfantasyrpg:clarity_tincture"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:5b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"darkfantasyrpg:vigor_elixir"},specialPrice:0,uses:0,xp:0},
+          {buy:{Count:6b,id:"darkfantasyrpg:obol_pouch"},buyB:{Count:-1b,id:"minecraft:air"},demand:0,maxUses:999,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:1b,id:"darkfantasyrpg:blood_brew"},specialPrice:0,uses:0,xp:0}
+        ]
+      }
+    },
+    PersistenceRequired:1b,
+    PresetUUID:[I;-1012011005,1012011005,-1112011005,1212011005],
+    SkinData:{Name:"PROFESSOR_01"},
+    TradingData:{TradingDataSet:{LastReset:0L,Type:"BASIC"}},
+    VariantType:"PROFESSOR_01",
+    id:"easy_npc:humanoid"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  PresetMetadata:{
+    author:"DarkFantasyRPG",
+    category:"Valdgraf",
+    created:1796236400000L,
+    description:"Капитан Маркус у костра Святилища: вводный квест у Старой Мельницы.",
+    entityTypeId:"easy_npc:humanoid",
+    modified:1796236400000L,
+    name:"Captain Marcus (Valdgraf)",
+    variantType:"KNIGHT_01",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+          Type:"OPEN_DEFAULT_DIALOG"
+        }]
+      }
+    },
+    ArmorItems:[{
+      Count:1b,id:"magistuarmory:chainmail_boots",tag:{Damage:0}
+    },{
+      Count:1b,id:"magistuarmory:chainmail_leggings",tag:{Damage:0}
+    },{
+      Count:1b,id:"magistuarmory:halfarmor_chestplate",tag:{Damage:0}
+    },{
+      Count:1b,id:"minecraft:air"
+    }],
+    CustomName:'{"color":"#D4B475","bold":true,"text":"Капитан Маркус"}',
+    DialogData:{
+      DialogDataSet:[{
+        Buttons:[{
+          Actions:[{
+            Cmd:"/quest start old_mill @initiator",ExecAsUser:0b,PermLevel:2,Type:"COMMAND"
+          },{
+            Cmd:"/zone unlock @initiator old_mill",ExecAsUser:0b,PermLevel:2,Type:"COMMAND"
+          },{
+            Type:"CLOSE_DIALOG"
+          }],Label:"accept_mill",Name:"Принять поручение (Мельница)"
+        },{
+          Actions:[{
+            Cmd:"/quest turnin old_mill @initiator",ExecAsUser:0b,PermLevel:2,Type:"COMMAND"
+          },{
+            Type:"CLOSE_DIALOG"
+          }],Label:"turnin_mill",Name:"Мельница очищена (Сдать квест)"
+        },{
+          Actions:[{
+            Cmd:"about_sanctuary",Type:"OPEN_NAMED_DIALOG"
+          }],Label:"ask_sanctuary",Name:"Что это за Святилище?"
+        },{
+          Actions:[{
+            Type:"CLOSE_DIALOG"
+          }],Label:"leave",Name:"Мне пора"
+        }],Label:"default",Name:"У врат Вальдгрейва",Priority:10,Texts:[{
+          Text:"Ещё один Связанный. Костёр тебя выплюнул — значит, долг перед Хароном уже капает.\\n\\nНе стой под ливнем, если не хочешь сгнить раньше срока. На окраине, у Старой мельницы, снова полезла нежить. Проверь Флягу и расчисти дорогу."
+        }]
+      },{
+        Buttons:[{
+          Actions:[{
+            Cmd:"default",Type:"OPEN_NAMED_DIALOG"
+          }],Label:"back",Name:"Назад"
+        }],Label:"about_sanctuary",Name:"О Святилище",Priority:-1,Texts:[{
+          Text:"Держись этого огня. У Святилища можно привязать душу, перевести дух и снять проклятия Харона за оболы.\\n\\nКогда будешь готов уйти за стены — найди Перевозчика у ворот, а в таверне Брам уже повесил первые контракты."
+        }]
+      }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    HandItems:[{
+      Count:1b,id:"magistuarmory:iron_bastardsword",tag:{Damage:0}
+    },{
+      Count:1b,id:"magistuarmory:iron_heatershield",tag:{Damage:0}
+    }],
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]
+    },
+    PersistenceRequired:1b,
+    PresetUUID:[I;-1012011001,1012011001,-1112011001,1212011001],
+    SkinData:{Name:"KNIGHT_01"},
+    VariantType:"KNIGHT_01",
+    id:"easy_npc:humanoid"
+  }
+}

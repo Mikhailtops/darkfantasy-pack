@@ -1,0 +1,5 @@
+#Entity IDs to disable rag dolls for
+#Input: ["minecraft"] will disable rag dolls for all entities from Minecraft
+#Input: ["minecraft:zombie"] will disable rag doll for zombie entity from Minecraft.
+blackList = ["minecraft:ender_dragon", "minecraft:wither"]
+

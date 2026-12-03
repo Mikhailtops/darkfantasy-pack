@@ -1,0 +1,13 @@
+
+[rendering]
+	#缓存全部 24 个实体渲染层与遗骸头盔的烘焙模型，消除每帧 bakeLayer() 导致的严重掉帧
+	cacheBakedLayerModels = true
+	#缓存血肉躯壳界面中的 5 个预览实体，避免每渲染帧新建 5 个完整 Mob
+	cacheGuiPreviewEntities = true
+	#修复遗骸胸甲在 renderToBuffer 中绕过传入缓冲导致的悬浮重复模型遮挡视野与附魔光泽丢失问题
+	fixRemnantChestplateRender = true
+	#当附属模组器官缺少对应体表贴图时安全跳过该层渲染，避免紫黑缺失材质与数组越界崩溃
+	skipMissingAddonOrganTextures = true
+	#跳过每帧空扫实体但从未调用 setColor 的无效雾效颜色计算过程
+	skipDeadFogColorScan = true
+
