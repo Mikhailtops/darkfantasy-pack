@@ -1029,8 +1029,9 @@ file = "mods/darkfantasyrpg-0.1.0.jar"
 hash = "b10c5914721e094043f5421a71897088e1185d19d06816ded931772e338d5037"
 
 [[files]]
-file = "mods/darkness-forge-1.20.1-2.0.103-fork.jar"
-hash = "6a1e7db25ad3eeb48642ac2fa3d5a61043e32493c9fda7f0631ba4f3f4cc3fd4"
+file = "mods/darkness.pw.toml"
+hash = "4a45539753ea6add84fde3569039b011ba561344d6d3e21550c4c25076d8443b"
+metafile = true
 
 [[files]]
 file = "mods/easy_npc-forge-1.20.1-7.21.0.pw.toml"
@@ -1312,3 +1313,7 @@ metafile = true
 [[files]]
 file = "resourcepacks/TO magic x EF 1.1.zip"
 hash = "60a4d8cd986d32715056083a4f33ceb4779ff293574ad1eca673e0b545a1d912"
+
+[[files]]
+file = "updatesborka.bat"
+hash = "c3357d2bb08b37dd5e662a14a630f761cbddde59894f5adbf6d9b4afb249d563"

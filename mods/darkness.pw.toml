@@ -1,0 +1,8 @@
+name = "Darkness"
+filename = "darkness-forge-1.20.1-2.0.103-fork.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Mikhailtops/darkfantasy-pack/main/jars/darkness-forge-1.20.1-2.0.103-fork.jar"
+hash-format = "sha256"
+hash = "6a1e7db25ad3eeb48642ac2fa3d5a61043e32493c9fda7f0631ba4f3f4cc3fd4"
