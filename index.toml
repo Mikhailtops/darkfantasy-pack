@@ -1026,7 +1026,7 @@ metafile = true
 
 [[files]]
 file = "mods/darkfantasyrpg-0.1.0.jar"
-hash = "b10c5914721e094043f5421a71897088e1185d19d06816ded931772e338d5037"
+hash = "e8b912f01e1bc329d35759797f6acb7eaac3ba9b0dbca1b00b610123e436ae03"
 
 [[files]]
 file = "mods/darkness.pw.toml"
@@ -1313,7 +1313,3 @@ metafile = true
 [[files]]
 file = "resourcepacks/TO magic x EF 1.1.zip"
 hash = "60a4d8cd986d32715056083a4f33ceb4779ff293574ad1eca673e0b545a1d912"
-
-[[files]]
-file = "updatesborka.bat"
-hash = "c3357d2bb08b37dd5e662a14a630f761cbddde59894f5adbf6d9b4afb249d563"
