@@ -1196,6 +1196,10 @@ hash = "15eadf3c1e6672d56465c20094dbfff6715c3dbc06c82fccab1066e310469938"
 metafile = true
 
 [[files]]
+file = "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar"
+hash = "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce"
+
+[[files]]
 file = "mods/particlerain-4.0.4+1.20.1-forge.pw.toml"
 hash = "246413004fe72fa768e287a0e8e5cea07011178197fcd09acd2a8787dc5c2a69"
 metafile = true
