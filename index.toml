@@ -1026,7 +1026,7 @@ metafile = true
 
 [[files]]
 file = "mods/darkfantasyrpg-0.1.0.jar"
-hash = "c8764afc3f6d8136c4238be6cb5e057c627c7826540dda43fe16bdcf5594b820"
+hash = "72cd317e11f5d7bde2e1acbcf23a4554bd2b659a51f4305596aa0882742c71f7"
 
 [[files]]
 file = "mods/darkness.pw.toml"
