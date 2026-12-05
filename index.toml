@@ -950,6 +950,10 @@ hash = "7491f63a36bb66c90ab27f9368d9f95aba588c888c386b41828cd3ff27038c6b"
 metafile = true
 
 [[files]]
+file = "mods/Vampirism-1.20.1-1.10.17.jar"
+hash = "a02309c8480f40ee3e77e85e9b200e9412be9b22b6adeb58d3043997b191b057"
+
+[[files]]
 file = "mods/WeaponsOfMiracles-2.0.171-mc1.20.1-forge.pw.toml"
 hash = "8ec8de22bb1669593f1d231cc6562443d3f371847534931c9b5b6120bcfcaed3"
 metafile = true
@@ -1256,6 +1260,14 @@ metafile = true
 [[files]]
 file = "mods/sonsofsinsbugfix-1.20.1-forge-1.0.1.jar"
 hash = "e280eb5c887b064baac68eb4c4ad6d303f2776d2584d3328507a8bd539bd7df9"
+
+[[files]]
+file = "mods/sophisticatedbackpacks-1.20.1-3.26.15.2228.jar"
+hash = "454733421e8d57ce6f16dae6317c8e25135cb36f26c9ba1b6f6f21bb6ca7b276"
+
+[[files]]
+file = "mods/sophisticatedcore-1.20.1-1.5.16.2433.jar"
+hash = "aa54a9a20915d961eef2714e7c4e425aeea8527001a98f3e23e79d6fbbb38588"
 
 [[files]]
 file = "mods/sound-physics-remastered-forge-1.20.1-1.5.1.pw.toml"
