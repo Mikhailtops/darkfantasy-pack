@@ -1145,8 +1145,14 @@ hash = "679f18652f849c49a2a68db00bc1e0a676b5104b1aa35870729daf3946e051e6"
 metafile = true
 
 [[files]]
-file = "mods/jei-1.20.1-forge-15.75.0.244.jar"
-hash = "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c"
+file = "mods/jei.pw.toml"
+hash = "d75874b6fc1a6f098631ee46757aaae5d3a04f4903c78a2e9b2c974eb736a9f3"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-loading.pw.toml"
+hash = "65ebde21c2ccdde81c2f7d373301d99201447c197ea0a675ae598da7e38815f4"
+metafile = true
 
 [[files]]
 file = "mods/kotlinforforge-4.12.0-all.pw.toml"
@@ -1169,8 +1175,9 @@ hash = "3efc1ffceb5c1b3c5a8355efdda8c74549606937a309afab0ed281dec54177ff"
 metafile = true
 
 [[files]]
-file = "mods/mezz_config-1.20.1-forge-0.7.1.jar"
-hash = "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c"
+file = "mods/mezzconfig.pw.toml"
+hash = "be0a07c95ab20a0d4e050464207e50168d63d41fe6606b8cd0b0f4be80e843e4"
+metafile = true
 
 [[files]]
 file = "mods/modernfix-forge-5.28.9-mc1.20.1.pw.toml"

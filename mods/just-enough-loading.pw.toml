@@ -1,0 +1,13 @@
+name = "Just Enough Loading"
+filename = "just-enough-loading-1.0.1forge-1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/8796/327/just-enough-loading-1.0.1forge-1.20.1.jar"
+hash-format = "sha256"
+hash = "1a807cc873e2a8fb0628e3a87aa89340027e59ed4050d5b95b6d0acaa2bbe1ee"
+
+[update]
+[update.curseforge]
+file-id = 8796327
+project-id = 1656229
