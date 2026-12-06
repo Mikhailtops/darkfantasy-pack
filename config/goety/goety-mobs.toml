@@ -32,7 +32,7 @@
 		rattledSpawnMaxCount = 4
 		#Spawn Weight for Rattleds, Default: 80
 		#Range: > 0
-		rattledSpawnWeight = 0
+		rattledSpawnWeight = 15
 		#Spawn minimum group count for Rattleds, Default: 4
 		#Range: > 1
 		rattledSpawnMinCount = 4
@@ -46,7 +46,7 @@
 		frayedSpawnMaxCount = 4
 		#Spawn Weight for Frayeds, Default: 80
 		#Range: > 0
-		frayedSpawnWeight = 0
+		frayedSpawnWeight = 15
 
 	[Spawning.Reprobate]
 		#Spawn maximum group count for Reprobate, must be equal or higher than min count, Default: 1
@@ -54,7 +54,7 @@
 		reprobateSpawnMaxCount = 1
 		#Spawn Weight for Reprobate, Default: 5
 		#Range: > 0
-		reprobateSpawnWeight = 0
+		reprobateSpawnWeight = 2
 		#Spawn minimum group count for Reprobate, Default: 1
 		#Range: > 1
 		reprobateSpawnMinCount = 1
@@ -87,7 +87,7 @@
 		warlockSpawnMinCount = 1
 		#Spawn Weight for Warlock, Default: 5
 		#Range: > 0
-		warlockSpawnWeight = 0
+		warlockSpawnWeight = 3
 		#Spawn maximum group count for Warlock, must be equal or higher than min count, Default: 1
 		#Range: > 1
 		warlockSpawnMaxCount = 1
@@ -95,7 +95,7 @@
 	[Spawning.Heretic]
 		#Spawn Weight for Heretic, Default: 5
 		#Range: > 0
-		hereticSpawnWeight = 0
+		hereticSpawnWeight = 3
 		#Spawn minimum group count for Heretic, Default: 1
 		#Range: > 1
 		hereticSpawnMinCount = 1
@@ -109,7 +109,7 @@
 		maverickSpawnMaxCount = 1
 		#Spawn Weight for Maverick, Default: 5
 		#Range: > 0
-		maverickSpawnWeight = 0
+		maverickSpawnWeight = 3
 		#Spawn minimum group count for Maverick, Default: 1
 		#Range: > 1
 		maverickSpawnMinCount = 1
@@ -141,7 +141,7 @@
 		necromancerSpawnMaxCount = 1
 		#Spawn Weight for Necromancer, Default: 1
 		#Range: > 0
-		necromancerSpawnWeight = 0
+		necromancerSpawnWeight = 2
 		#Whether Necromancers can be part of structure spawn pools. Default: false
 		necromancerSpawnStructure = false
 		#Spawn minimum group count for Necromancer, Default: 1

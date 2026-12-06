@@ -406,7 +406,7 @@ hash = "d7d2be89d38c4c1c65db1d1e238259d8df2908c21b714b3d13f15f14bbfe56df"
 
 [[files]]
 file = "config/goety/goety-mobs.toml"
-hash = "8512f6b45448d7aeba48c50712b6b153def705d54c160b672162cbb4ff94aae0"
+hash = "2e30ae803979d8193633b59b6a91c9fe516c0045419fbef76d341bbc49828b5f"
 
 [[files]]
 file = "config/goety/goety-spells.toml"
@@ -1030,7 +1030,7 @@ metafile = true
 
 [[files]]
 file = "mods/darkfantasyrpg-0.1.0.jar"
-hash = "b31afd7bde19e3b93be91ff1771cc76ca70ba7d9e4e4655453d4b924ffb8b55e"
+hash = "bfc988c8ff1932103aa1d909bd60047a7f8a38476265414c071bcc8da8ab6a14"
 
 [[files]]
 file = "mods/darkness.pw.toml"
@@ -1132,6 +1132,11 @@ metafile = true
 [[files]]
 file = "mods/gtbcs_spell_lib-3.1.2-1.20.1.pw.toml"
 hash = "582d2a552b17f202039e0fa7a16fc27fdc1ecd4dd8a023f0231ac3a1f46de100"
+metafile = true
+
+[[files]]
+file = "mods/guard-villagers.pw.toml"
+hash = "92b792f38dbd1b89f651362f208f591b80b6f3059e6f6548661e5ab10bd28d55"
 metafile = true
 
 [[files]]
