@@ -1,6 +1,6 @@
 name = "bloodybits-2.1.0-1.20.1"
 filename = "bloodybits-2.1.0-1.20.1.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/4xxMfxFO/versions/7LwRzFUd/bloodybits-2.1.0-1.20.1.jar"

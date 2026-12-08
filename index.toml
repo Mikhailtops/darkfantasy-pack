@@ -86,7 +86,7 @@ hash = "f1befc9fd7dd9205f4ad1dd826589e02ee2b55a072ee1e9cf3b03a694141502a"
 
 [[files]]
 file = "config/bloodybits-common.toml"
-hash = "86834a6975add61ede6b0db1bae70e12b4f1ea1db426e757aa41633e2d7a8f50"
+hash = "63dfedad2e36061857c3494cf75e7d514bfb8012a84d0af10b32fce929f0be81"
 
 [[files]]
 file = "config/cameraoverhaul.toml"
@@ -995,7 +995,7 @@ metafile = true
 
 [[files]]
 file = "mods/bloodybits-2.1.0-1.20.1.pw.toml"
-hash = "7c277d79b7b31563bf510a69de2adb801e45c7e56d3a391f87f0b33127130a8f"
+hash = "74877caab15d5abf5768cd162d06fa47d97b9d5b7570f26129d330579d6fe27e"
 metafile = true
 
 [[files]]
@@ -1030,7 +1030,7 @@ metafile = true
 
 [[files]]
 file = "mods/darkfantasyrpg-0.1.0.jar"
-hash = "1e1fa27e5eebc841a55f4b8f7740c7171b9711f014571af55d44a436bf9ad1e4"
+hash = "2a4a4d4413e9cd0f335d37b51b966725a5d90b7560f618333e5f7e832c8b4598"
 
 [[files]]
 file = "mods/darkness.pw.toml"
