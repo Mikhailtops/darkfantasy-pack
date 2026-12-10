@@ -126,7 +126,7 @@ hash = "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea"
 
 [[files]]
 file = "config/darkfantasyrpg-common.toml"
-hash = "e2f760e77ca1dae8f57f8151e37f9b4193cab2654c653c1ff572eae2d53c2544"
+hash = "05579fda0a0fbc3e1983f6827d221d12934572c81eb431e8165f96a5e9f51bca"
 
 [[files]]
 file = "config/darkness.properties"
@@ -1030,7 +1030,7 @@ metafile = true
 
 [[files]]
 file = "mods/darkfantasyrpg-0.1.0.jar"
-hash = "76cfa4eacb2e62b75c477eaff788e7e28420d647b085e0bee65e0009b1b1c338"
+hash = "defa76100f65157b933b887b34b06a7f8c472f7cf4a7c5a917a421529c2df2d2"
 
 [[files]]
 file = "mods/darkness.pw.toml"

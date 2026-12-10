@@ -58,6 +58,36 @@
 	#Weight for mercy (no penalty).
 	#Range: 0 ~ 1000
 	weightMercy = 5
+	#Weight for abyss_whisper (+35..45 distortion & 1.5x darkness buildup 5m).
+	#Range: 0 ~ 1000
+	weightAbyssWhisper = 10
+	#Weight for shackles_weight (-25% Epic Fight stamina regen & -8% speed 8-10m).
+	#Range: 0 ~ 1000
+	weightShacklesWeight = 10
+	#Weight for unhealing_wound (respawn at 50% HP, blocks standard healing flasks 5m).
+	#Range: 0 ~ 1000
+	weightUnhealingWound = 10
+	#Weight for blade_defilement (wipes oil charges & silences runes until Sanctuary 3x3 rest).
+	#Range: 0 ~ 1000
+	weightBladeDefilement = 8
+	#Weight for dead_sight (blocks tracker/Byakugan X-ray & narrows dark vision 6-8m).
+	#Range: 0 ~ 1000
+	weightDeadSight = 10
+	#Weight for prey_brand (+35% enemy detection radius & stops mob retreats 10m).
+	#Range: 0 ~ 1000
+	weightPreyBrand = 10
+	#Weight for hollow_stomach (disables food HP regen & halves saturation 8m).
+	#Range: 0 ~ 1000
+	weightHollowStomach = 10
+	#Weight for void_mana_burn (burns 60-80% Iron's mana & -20% mana regen 6m, or 30s cast slow).
+	#Range: 0 ~ 1000
+	weightVoidManaBurn = 10
+	#Weight for trembling_hands (-12% attack speed 7m).
+	#Range: 0 ~ 1000
+	weightTremblingHands = 10
+	#Weight for ash_debt (blocks travel campfires & +50% next purify cost until Sanctuary 3x3 rest).
+	#Range: 0 ~ 1000
+	weightAshDebt = 8
 
 [flask]
 	#Base fraction of max HP restored by Ashen Flask at level 1 (0.40 = 40%).
@@ -85,13 +115,69 @@
 [world_events]
 	#If true, rare atmospheric world events can trigger in the Overworld outside cities.
 	enabled = true
-	#Duration of random world events in seconds (default 300s = 5 min).
-	#Range: 60 ~ 1800
-	durationSeconds = 300
-	#Minimum cooldown in seconds between automatic world events (default 1500s = 25 min).
+	#Minimum time between MAJOR event starts (2-3 in-game days = 2400-3600s).
 	#Range: 120 ~ 14400
 	minIntervalSeconds = 1500
-	#Chance per check once cooldown expires that a random world event begins.
-	#Range: 0.01 ~ 1.0
-	triggerChance = 0.35
+	#Maximum wait between MAJOR event starts.
+	#Range: 120 ~ 14400
+	maxIntervalSeconds = 2400
+	#Minimum time between MINOR atmospheric events (10-15 minutes = 600-900s).
+	#Range: 60 ~ 7200
+	minorMinIntervalSeconds = 600
+	#Maximum time between MINOR atmospheric events.
+	#Range: 60 ~ 7200
+	minorMaxIntervalSeconds = 900
+
+[night_hunt]
+	enabled = true
+	#Range: 0.0 ~ 1.0
+	eliteSpawnChance = 0.09
+	#Range: 0.0 ~ 5.0
+	obolMultiplier = 1.5
+	#Extra multiplier at Fear >= 70.
+	#Range: 0.0 ~ 5.0
+	highFearMultiplier = 1.25
+	#Chance for a normally unrewarded hostile to drop 2–5 base obols.
+	#Range: 0.0 ~ 1.0
+	commonObolChance = 0.22
+	#Range: 0.0 ~ 1.0
+	eliteWhetstoneChance = 0.35
+	#Range: 0.0 ~ 1.0
+	eliteOilChance = 0.2
+	#Range: 0.0 ~ 1.0
+	eliteEssenceChance = 0.08
+
+[tactical_ai]
+	#Enable smart tactical mob AI behaviors (flanking, retreating, sabotage, sanctuary/amaterasu avoidance).
+	enableTacticalAi = true
+	#Interval in ticks between staggered tactical environment & target recalculations per mob.
+	#Range: 4 ~ 60
+	aiThinkIntervalTicks = 12
+	#HP fraction threshold below which tactical mobs attempt panic retreat or false-retreat ambush.
+	#Range: 0.05 ~ 0.85
+	retreatHpPercent = 0.38
+	#Radius in blocks within which a horn/roar call alerts allied hostile mobs.
+	#Range: 8.0 ~ 64.0
+	reinforcementRadius = 28.0
+	#Allow dark-aligned monsters in combat to knock down nearby torches (drops as item).
+	allowTorchSabotage = true
+	#Allow strong/elite melee mobs (maxHealth >= 35) to break wooden doors and fence gates in pursuit.
+	allowObstacleBreach = true
+
+[experience]
+	#Minimum fraction of total vanilla XP lost on player death (0.05 = 5%).
+	#Range: 0.0 ~ 1.0
+	deathXpLossMinPercent = 0.05
+	#Maximum fraction of total vanilla XP lost on player death (0.15 = 15%).
+	#Range: 0.0 ~ 1.0
+	deathXpLossMaxPercent = 0.15
+	#Vanilla XP multiplier for spawner mobs (0.15 = 85% reduction, minimum 1 XP).
+	#Range: 0.0 ~ 1.0
+	spawnerXpMultiplier = 0.15
+	#Vanilla XP collected in one chunk within 5 minutes before halving subsequent XP.
+	#Range: 10 ~ 100000
+	chunkXpSoftLimit = 400
+	#Vanilla XP level threshold after which picked up vanilla XP is reduced by 65%.
+	#Range: 1 ~ 10000
+	xpSoftCapLevel = 50
 
