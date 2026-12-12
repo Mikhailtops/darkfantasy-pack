@@ -837,6 +837,11 @@ file = "kubejs/assets/kubejs/textures/item/example_item.png"
 hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
 [[files]]
+file = "kubejs/client_scripts/darkfantasy-controls-preset.pw.toml"
+hash = "8ad2d345f07c7ae0c3d5cbe39bb8397eb0304a9a9323470fef9195202768d832"
+metafile = true
+
+[[files]]
 file = "kubejs/client_scripts/example.js"
 hash = "152019ed6e0410a82805a95ea10f1ad1a17beaf2b50864d89b8fa9d172129ac7"
 

@@ -1,0 +1,13 @@
+name = "Dark Fantasy - Controls Preset"
+filename = "darkfantasy-controls-preset.js"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Mikhailtops/darkfantasy-pack/main/client-jars/darkfantasy-controls-preset.js"
+hash-format = "sha256"
+hash = "01719d6aaeae7a8b71ed404d52eddbb8577ece823f00655d49e9bf3d6768d5d1"
+
+[option]
+optional = true
+default = false
+description = "One-time preset for default keybinds. Keeps keys you already reassigned."
