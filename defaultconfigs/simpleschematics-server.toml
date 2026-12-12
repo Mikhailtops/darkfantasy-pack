@@ -1,0 +1,28 @@
+#Who may send schematics to the server for a Materials check, a Survival build, a Creative paste or a printer: everyone, operators (permission level 2) or nobody. Previews never send anything.
+schematicSending = "operators"
+#Who may capture loaded blocks into a new schematic: operators (permission level 2, in Creative) or everyone (any player, any game mode, any loaded area).
+captureAccess = "operators"
+#Resume a printer by itself when its chunk ticks again after an unload or a normal server restart, if it was running and nothing but that stopped it. A manual pause, owed items, recovery or a rules change still waits for its owner.
+printerAutoResume = false
+#Creative world work budget per tick, in microseconds. Storage runs separately.
+#Range: 250 ~ 25000
+creativeTickMicros = 1200
+#Maximum operations per tick, in addition to the time budget; not a schematic size limit.
+#Range: 64 ~ 1000000
+creativeStepsPerTick = 512
+#Shared paid job work budget per server tick, in microseconds.
+#Range: 250 ~ 25000
+survivalTickMicros = 900
+#Decoded undo data budget per player per world; at most ten records are retained.
+#Range: 1 ~ 1024
+creativeHistoryMiB = 64
+#Decoded Creative undo data budget for the whole server world.
+#Range: 1 ~ 4096
+globalCreativeHistoryMiB = 512
+#Maximum paid placement groups per game second for each job. Journalling, supplies and server load can make construction slower.
+#Range: 1 ~ 200
+survivalMaxGroupsPerSecond = 200
+#Minimum seconds between paid placement groups for each Survival build and printer, so builds take real time. 0 means no minimum. Players can choose slower, never faster.
+#Range: 0 ~ 3600
+survivalMinSecondsPerGroup = 0
+

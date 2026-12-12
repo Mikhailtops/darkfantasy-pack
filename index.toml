@@ -126,7 +126,7 @@ hash = "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea"
 
 [[files]]
 file = "config/darkfantasyrpg-common.toml"
-hash = "05579fda0a0fbc3e1983f6827d221d12934572c81eb431e8165f96a5e9f51bca"
+hash = "04d628f77b1a7f4bdcef6a9ff92c9d973870c032feccaa7a6e0c319b2ce981b0"
 
 [[files]]
 file = "config/darkness.properties"
@@ -521,8 +521,16 @@ file = "config/presencefootsteps/userconfig.json"
 hash = "8cf6192eda81b3a27737440cfdedc05c40a8c1b552583114c1aa6fb2673ca907"
 
 [[files]]
+file = "config/recruits-client.toml"
+hash = "676ceb9678b0aa9f168f505abc7c1d2326615050ab86549ca1eb5bb831ef6e43"
+
+[[files]]
 file = "config/resurrection-common.toml"
 hash = "95b56664d459506e9379789891a0fc069b8739b64cc387cb3b73620dfbfa376d"
+
+[[files]]
+file = "config/rexcruits-common.toml"
+hash = "66a61aa9c3072a3a0e2dc4bf8b38ad2b30d25f9529551866d9541a55a1a57588"
 
 [[files]]
 file = "config/ryoamiclights.toml"
@@ -659,6 +667,14 @@ hash = "0d6df4e504020b5ef1be58e88b3d7c0f643d4970679b4e2f91afcec85e3cce26"
 [[files]]
 file = "config/yacl.json5"
 hash = "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820"
+
+[[files]]
+file = "defaultconfigs/recruits-server.toml"
+hash = "e720b3b27df7d93a8c4295a55f967e1e110a6729204ad6a4e7c3b34f5e29ca63"
+
+[[files]]
+file = "defaultconfigs/simpleschematics-server.toml"
+hash = "08740f552e1d4d432bd2bd53208a8e615a739313a465ee083ea0fe10b0eda2ad"
 
 [[files]]
 file = "easy_npc/backup/2026-12-01/2026-12-01_97110d55-ce47-42f3-b9e2-bf0fb53d017b.backup.npc.nbt"
@@ -833,6 +849,10 @@ file = "kubejs/config/common.properties"
 hash = "bd4d58656149f8b8a586bd6d35648d6bfa32a197b7732d3f495ff925142a1d0c"
 
 [[files]]
+file = "kubejs/server_scripts/ashen_forge_economy.js"
+hash = "ee6cc1c3fcdb3b18c52eec9d7fe42a6c3cec1b84a6055c114cd1d8258c900501"
+
+[[files]]
 file = "kubejs/server_scripts/balance_cleanup.js"
 hash = "eb314125e2f4a8ebc3fd684b93ae3ab0c800d63e9a6a18efd4a31ccee7e97f29"
 
@@ -872,6 +892,11 @@ hash = "649a5d10248b93fe79631413132274e9d4f74b714b231a2c3047aec5693eaade"
 metafile = true
 
 [[files]]
+file = "mods/BuildPasteMod-1.20.1v1.11.pw.toml"
+hash = "9f7c448e7b7fe20237c3cda1dc81f626f222d243297b5c128f5d51450b315cf0"
+metafile = true
+
+[[files]]
 file = "mods/CameraOverhaul-v2.1.2-forge+mc[1.20-1.20.5].pw.toml"
 hash = "a7db624e1f545402ec3e4a1213b1eb0bae8b2787fa8a892c2821fbbd07847263"
 metafile = true
@@ -898,6 +923,11 @@ hash = "707cf39eb71456f8a4d4b8192fb1c7b340748b06d861b747a8cc686fa6301d88"
 [[files]]
 file = "mods/EpicFightPhysicRagDoll-1.20.1-1.1.jar"
 hash = "f861ff3192305d0e67852020d9d59f7b26d2aebaa62770355ebc828cdf980c7b"
+
+[[files]]
+file = "mods/EternalStarlight-0.9.1.pw.toml"
+hash = "c08d68ecddf09bb5d52bf7086e163511b54f70674687b6e1a43fc388c10b3b95"
+metafile = true
 
 [[files]]
 file = "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.pw.toml"
@@ -999,6 +1029,11 @@ hash = "74877caab15d5abf5768cd162d06fa47d97b9d5b7570f26129d330579d6fe27e"
 metafile = true
 
 [[files]]
+file = "mods/blue_skies-1.20.1-1.3.31.pw.toml"
+hash = "2f9e4bfe3495997bfd46327975db165b0c50d1656709023f611670336d2b6ffc"
+metafile = true
+
+[[files]]
 file = "mods/born_in_chaos_[Forge]1.20.1_1.7.5.pw.toml"
 hash = "619c2a81ad3f40aa60605b9f5f655405962226cc90f7d8f2748532813c40729a"
 metafile = true
@@ -1030,7 +1065,7 @@ metafile = true
 
 [[files]]
 file = "mods/darkfantasyrpg-0.1.0.jar"
-hash = "defa76100f65157b933b887b34b06a7f8c472f7cf4a7c5a917a421529c2df2d2"
+hash = "0b2365a5688e06f2473c91bb5330f40d7f14b85137de8d6a0758131cc39badea"
 
 [[files]]
 file = "mods/darkness.pw.toml"
@@ -1088,6 +1123,11 @@ metafile = true
 [[files]]
 file = "mods/epic-knights-x-epic-fight-(unofficial)-0.0.2.pw.toml"
 hash = "f40d1c2230509b727565590ba67fb114cb46ca6e0a7fb3671162df974b9a5fbd"
+metafile = true
+
+[[files]]
+file = "mods/epicrecruitsv1.2.2.pw.toml"
+hash = "5141d0af7f33700e12b7c8da695096b67ee9ca13f6ef7cd70d9e7017ba4ab91c"
 metafile = true
 
 [[files]]
@@ -1175,6 +1215,11 @@ hash = "1feb55e08057e5f639a4f5a58c5e61786bac89f8e6465ac4a6033223c352fda4"
 metafile = true
 
 [[files]]
+file = "mods/magicnpcs-0.9.1.pw.toml"
+hash = "07653c7bd346e7310e2a9864acdbb75020103590c917b7e6a9e709c8c59005c9"
+metafile = true
+
+[[files]]
 file = "mods/medieval_buildings-1.20.1-1.1.3-forge.pw.toml"
 hash = "3efc1ffceb5c1b3c5a8355efdda8c74549606937a309afab0ed281dec54177ff"
 metafile = true
@@ -1197,6 +1242,11 @@ metafile = true
 [[files]]
 file = "mods/mowziesmobs-1.8.2.pw.toml"
 hash = "e66de2661b3f9d677501300c243600ca176fc3fd1a86b910949d2c380167a0d5"
+metafile = true
+
+[[files]]
+file = "mods/netschematic-forge-1.20.1-0.1.2.pw.toml"
+hash = "b6ef97a1de2048f9c3eb4c306dadb24a28051d76ae6d5963ef533b568b36b9df"
 metafile = true
 
 [[files]]
@@ -1249,6 +1299,16 @@ hash = "218c536f26bee9d24541e27850d3e0abf4e434faaf9943b6db2f5ae939740f06"
 metafile = true
 
 [[files]]
+file = "mods/ranksandtitles-1.2.0.pw.toml"
+hash = "4467fcb3385139aed987716363ebcd3c970425d888f8a7ccfac2fb15ac45588c"
+metafile = true
+
+[[files]]
+file = "mods/recruits-1.20.1-1.15.2.pw.toml"
+hash = "6c27121197454cce21b03e5f233bac410d954b95284c16df1b7ee8a996199487"
+metafile = true
+
+[[files]]
 file = "mods/refm-0.3.11-1.20.1.pw.toml"
 hash = "ddd076fa135bc29347f37abb58423fe051b20cf8986853a62f48d7d093a62231"
 metafile = true
@@ -1259,8 +1319,18 @@ hash = "0c2d8589b0fdb5c9d54c23ee9b95e5187cd08a8448ba17310bf6d4d452a70801"
 metafile = true
 
 [[files]]
+file = "mods/rexcruits-1.4.0.pw.toml"
+hash = "ce68fa6df9669ddb103c50e5d3cab6decf1e3bca39d4b8a58e3ffe4c0f6c95c8"
+metafile = true
+
+[[files]]
 file = "mods/rhino-forge-2001.2.3-build.10.pw.toml"
 hash = "fc1d9011fcac54790b46f9f8ffced77cb66a0480e88f25a6b1ccb390d150df29"
+metafile = true
+
+[[files]]
+file = "mods/simpleschematics-forge-1.20.1-0.6.0.pw.toml"
+hash = "591220f8f5365735d750c51fd82798ec5a20ee5a5d746fff5e209ea320f879e0"
 metafile = true
 
 [[files]]
@@ -1297,6 +1367,11 @@ metafile = true
 [[files]]
 file = "mods/spelltrails-forge-mc1.20.1-0.1.1.jar"
 hash = "ffe1cdf85af7d25b77e4e265149e0744030fd35b165d3de60d4dae00838585f4"
+
+[[files]]
+file = "mods/structure_gel-1.20.1-2.16.2.pw.toml"
+hash = "45da41b042172ea884a0ad31f2573466a415f741042c7c3e3328c73412b6ad8f"
+metafile = true
 
 [[files]]
 file = "mods/supplementaries-1.20-3.1.45-forge.pw.toml"

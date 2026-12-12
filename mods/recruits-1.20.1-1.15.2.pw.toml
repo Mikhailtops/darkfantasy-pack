@@ -1,0 +1,8 @@
+name = "recruits-1.20.1-1.15.2"
+filename = "recruits-1.20.1-1.15.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8339/846/recruits-1.20.1-1.15.2.jar"
+hash-format = "sha256"
+hash = "4b53c1b752e886ba10985aad2df30d668971810230eb77867e07428a21d1af7f"

@@ -1,0 +1,8 @@
+name = "rexcruits-1.4.0"
+filename = "rexcruits-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8872/767/rexcruits-1.4.0.jar"
+hash-format = "sha256"
+hash = "773fe6219c3268344c1950ba94c34ce70c8c79cc44648678ad80d30eecdfa514"

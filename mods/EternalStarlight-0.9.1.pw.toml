@@ -1,0 +1,8 @@
+name = "Eternal Starlight (Forge)"
+filename = "EternalStarlight-0.9.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9650/210/EternalStarlight-0.9.1.jar"
+hash-format = "sha256"
+hash = "21990625bcb0b51464fbe1c5a9518b1a45e3e1fb096d7fba558c629d655c5b1e"

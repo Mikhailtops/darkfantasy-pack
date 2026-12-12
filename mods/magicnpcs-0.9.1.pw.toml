@@ -1,0 +1,8 @@
+name = "magicnpcs-0.9.1"
+filename = "magicnpcs-0.9.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8869/484/magicnpcs-0.9.1.jar"
+hash-format = "sha256"
+hash = "aa97075e91a1e42f36f126e8401bea3ad807bdc7cf44e107826d4dc9466f84da"

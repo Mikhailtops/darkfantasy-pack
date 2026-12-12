@@ -1,0 +1,8 @@
+name = "Blue Skies"
+filename = "blue_skies-1.20.1-1.3.31.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5010/316/blue_skies-1.20.1-1.3.31.jar"
+hash-format = "sha256"
+hash = "dda5351a7d75f8074e9878912140fd5ab2fe4e74d7678d4f9c52c0b86bce9748"

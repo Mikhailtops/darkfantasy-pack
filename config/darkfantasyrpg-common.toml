@@ -16,7 +16,7 @@
 [bonfires]
 	#Base obol cost to purify all active curses at a Sanctuary Bonfire.
 	#Range: 0 ~ 1000000
-	purifyCurseCost = 120
+	purifyCurseCost = 95
 	#How long a Travel Campfire burns before disappearing (in seconds). Default: 150s (2.5 min).
 	#Range: 10 ~ 3600
 	travelCampfireDurationSeconds = 150
@@ -131,9 +131,9 @@
 [night_hunt]
 	enabled = true
 	#Range: 0.0 ~ 1.0
-	eliteSpawnChance = 0.09
+	eliteSpawnChance = 0.06
 	#Range: 0.0 ~ 5.0
-	obolMultiplier = 1.5
+	obolMultiplier = 1.35
 	#Extra multiplier at Fear >= 70.
 	#Range: 0.0 ~ 5.0
 	highFearMultiplier = 1.25
@@ -152,7 +152,7 @@
 	enableTacticalAi = true
 	#Interval in ticks between staggered tactical environment & target recalculations per mob.
 	#Range: 4 ~ 60
-	aiThinkIntervalTicks = 12
+	aiThinkIntervalTicks = 16
 	#HP fraction threshold below which tactical mobs attempt panic retreat or false-retreat ambush.
 	#Range: 0.05 ~ 0.85
 	retreatHpPercent = 0.38

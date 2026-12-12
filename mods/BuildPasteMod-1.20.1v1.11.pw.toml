@@ -1,0 +1,13 @@
+name = "BuildPasteMod-1.20.1v1.11"
+filename = "BuildPasteMod-1.20.1v1.11.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/9kNC5Mrh/versions/vIsKcY7V/BuildPasteMod-1.20.1v1.11.jar"
+hash-format = "sha256"
+hash = "73506940e6ec61608b57b24128d50499eb07d6d07756e3cd158dbb94bd461ae4"
+
+[option]
+optional = true
+default = false
+description = "BuildPaste for Creative singleplayer. The Forge release does not support dedicated servers."

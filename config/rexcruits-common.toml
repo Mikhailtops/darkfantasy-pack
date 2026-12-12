@@ -1,0 +1,6 @@
+[upkeep]
+    upkeepItem = "darkfantasyrpg:obol_coin"
+
+[diplomacy]
+    diplomacyCurrencyItem = "darkfantasyrpg:obol_coin"
+

@@ -1,0 +1,8 @@
+name = "epicrecruitsv1.2.2"
+filename = "epicrecruitsv1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8756/900/epicrecruitsv1.2.2.jar"
+hash-format = "sha256"
+hash = "345173caa89e4998ca2c7cf98f9c523016f2f91da06ec86884bedff7c004ffd2"

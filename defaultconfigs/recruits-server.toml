@@ -1,0 +1,20 @@
+[Recruits]
+    RecruitCurrency = "darkfantasyrpg:obol_coin"
+    RecruitCost = 24
+    BowmanCost = 34
+    CrossbowmanCost = 48
+    ShieldmanCost = 52
+    HorsemanCost = 84
+    NomadCost = 78
+    RecruitsPayment = true
+    RecruitsPaymentAmount = 2
+    RecruitsPaymentInterval = 15
+    RecruitsChunkLoading = false
+
+[Villages]
+    OverrideIronGolemSpawn = false
+
+[Patrols]
+    ShouldPillagerPatrolsSpawn = false
+    RecruitPatrolsSpawnChance = 3.0
+    RecruitPatrolSpawnInterval = 30
