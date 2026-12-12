@@ -1,8 +1,8 @@
-name = "NetSchematics"
-filename = "netschematic-forge-1.20.1-0.1.2.jar"
+name = "NetSchematics (Dark Fantasy Forge compatibility build)"
+filename = "netschematic-forge-1.20.1-0.1.2-darkfantasy.jar"
 side = "client"
 
 [download]
-url = "https://edge.forgecdn.net/files/9191/719/netschematic-forge-1.20.1-0.1.2.jar"
+url = "https://raw.githubusercontent.com/Mikhailtops/darkfantasy-pack/main/client-jars/netschematic-forge-1.20.1-0.1.2-darkfantasy.jar"
 hash-format = "sha256"
-hash = "7f5c15de08396fe97fb5ff098e6d10173e3ceb9490552043c2c6f87a3d6892b7"
+hash = "df6b8f0d86af5384f7fab9bbb689131cb9c069b760fa5170b2bd61accfd866da"
