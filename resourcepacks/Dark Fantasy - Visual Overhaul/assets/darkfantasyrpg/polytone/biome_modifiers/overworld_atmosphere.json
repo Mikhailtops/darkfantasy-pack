@@ -1,0 +1,10 @@
+{
+  "targets": [
+    "#minecraft:is_overworld",
+    "terralith:.*"
+  ],
+  "water_color": "#2D464C",
+  "water_fog_color": "#142226",
+  "fog_color": "#6E7884",
+  "sky_color": "#5D6978"
+}

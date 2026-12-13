@@ -1,0 +1,11 @@
+{
+  "targets": [
+    "minecraft:dark_forest",
+    "terralith:.*dark.*",
+    "terralith:.*ancient.*"
+  ],
+  "grass_color": "#424E3A",
+  "foliage_color": "#394632",
+  "water_color": "#263D42",
+  "water_fog_color": "#101B1E"
+}

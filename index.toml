@@ -1070,7 +1070,7 @@ metafile = true
 
 [[files]]
 file = "mods/darkfantasyrpg-0.1.0.jar"
-hash = "0b2365a5688e06f2473c91bb5330f40d7f14b85137de8d6a0758131cc39badea"
+hash = "c0f52ab66fe362455ea230d6d3229bf5f99af6eadfda568b432b993ef7818811"
 
 [[files]]
 file = "mods/darkness.pw.toml"
@@ -1415,6 +1415,118 @@ metafile = true
 [[files]]
 file = "resourcepacks/Dark Fantasy - ForgeSkyboxes compatibility/pack.mcmeta"
 hash = "c9809bf8bdabfbee549ac22f2aa1882c2a364903b902ef240f6a10f8d379933a"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/darkfantasyrpg/dynamiclights/item/ashen_ember.json"
+hash = "11ea819e2a37bf48ad0ca077a1854b253e84d9a48b3e3ac51b62442394dc65a3"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/darkfantasyrpg/dynamiclights/item/molten_meteorite_core.json"
+hash = "754ad85bd327f93a501b6b33e185df21d7f97eb3461041985b7a875bc8402b0c"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/darkfantasyrpg/dynamiclights/item/sanctuary_bonfire.json"
+hash = "a9d3edeef2616bab958e99a9288d2b546b0823bb28e0e47196d0f7fc0bec66ba"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/darkfantasyrpg/dynamiclights/item/temper_essence_ashen.json"
+hash = "1bc1dc50a1f59207c862ed6e33a96266a6af619ae81fd1f46ef20be627ba115d"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/darkfantasyrpg/dynamiclights/item/travel_campfire.json"
+hash = "9ce0e7f31681fa5246bf51baf2b1609931c35fe2a83270f1b5a4d45250b3c0b7"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/darkfantasyrpg/polytone/biome_modifiers/dark_forest_overhaul.json"
+hash = "3db6d5ff79badeb0b130dc3d071ddb0bcab5c93a31237ed35cac1c33d5fb4181"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/darkfantasyrpg/polytone/biome_modifiers/overworld_atmosphere.json"
+hash = "364c244b38564b113e44f123cf69c282a73de448e0938a7b60a1aba319be2453"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/darkfantasyrpg/polytone/biome_modifiers/swamp_overhaul.json"
+hash = "ef236fd57bb131808255c3d30e0dcfde109428db7aa571b8a0cbc91643162a6a"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/minecraft/textures/colormap/foliage.png"
+hash = "6fe5ab7bd3e44c65c7da5ae36613de0d71b5b7bf5430d7820015f78f9e3a6c55"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/minecraft/textures/colormap/grass.png"
+hash = "1ce6651d408735a0c62e8af527754b4d531bf125d4f6a8d33a6693214c4a2ace"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/assassin_gui.png"
+hash = "bb7900dc2e030316f00ff581aa48a9fb8bec82bcadce960e7c0ac13bc992c74f"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/command_gui.png"
+hash = "196d7e036cd8d7d824462c5b7520faafcb38538aa9ca05d036ecf36434c08cc1"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/gui_big.png"
+hash = "7ed3f570c75e1e72fe07ffff5350f518d44bc75879f771d813301ddc0f32b6ab"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/gui_small.png"
+hash = "bb7b690ddefced55db3e30ef6b161f8491b8127d24ded177ce981ba6680d753e"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/hire_gui.png"
+hash = "0d0f823566476e6201565bd0789d0c748b57e6b26dfd915a3e6abfd16911758f"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/noble_villager.png"
+hash = "91af7e08e44cb0004e788407c2aad31d513ffe6ceab38e71e252139741d19f8b"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/professions/blank_gui.png"
+hash = "ce461b3e598f2272c663062a8cbb0270515227cd9fd458927c27e325712902e3"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/professions/professions_main_gui.png"
+hash = "520ede6228c97dc70bfb20bf952ed4ad78b7016996a11cda014bbeb15e01261e"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/professions/waypoint_list_gui.png"
+hash = "11ba2e530c5891d7234e49f5923de269aeaef260807a8c5663d3befd10f38109"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/recruit_gui.png"
+hash = "1c250dadafcd362731156ef31b0574e3c774ca5060be60f0737c7f607e35b758"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/select_player.png"
+hash = "cfe2efd69c0111599035bb007ddd84ae5f5d7a3f4df6f8be56e4edce5074c575"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/select_with_filter.png"
+hash = "a57ff988f265b463d03def6cc6aa2095b9e63ba78b556476e68e09c102cb6996"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/team/team_create_gui.png"
+hash = "71022b6151992c9b36d7a953135d17648b7f4fe94563665bbdc415a0edeaa2f3"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/team/team_inspect.png"
+hash = "0271ff5ea4bc37374388e9768c9b132622ce79362d756c10a62b89f547e8bead"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/team/team_inspect_gui.png"
+hash = "f4ef975d67926d048d8f495f7205186a414e0e8bf744feb913c72173a503437b"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/team/team_list_gui.png"
+hash = "98506458fb8498e8773abcb0d027a71afced0f8407b7173a21b85fec14fc2884"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/assets/recruits/textures/gui/team/team_manage_player_gui.png"
+hash = "8e8aa84b0fb16a9baa686c98f040fd865ae2b43cbdde026b97e886788ec3eaec"
+
+[[files]]
+file = "resourcepacks/Dark Fantasy - Visual Overhaul/pack.mcmeta"
+hash = "1f72f671fa2eb7c50181feb7fd14480a4fbb24f11ce58288a360eacaf01b7c3e"
 
 [[files]]
 file = "resourcepacks/Dramatic Skys Demo 1.5.3.36.6.pw.toml"

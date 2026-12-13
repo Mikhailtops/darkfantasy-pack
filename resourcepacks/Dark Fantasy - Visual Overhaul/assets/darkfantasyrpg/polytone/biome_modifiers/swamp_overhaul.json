@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    "terralith:.*swamp.*",
+    "terralith:.*bayou.*",
+    "terralith:.*marsh.*"
+  ],
+  "water_color": "#343D2C",
+  "water_fog_color": "#161C12",
+  "grass_color": "#4A523B",
+  "foliage_color": "#424933",
+  "fog_color": "#5C6358"
+}
